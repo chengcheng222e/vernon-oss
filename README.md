@@ -1,3 +1,5 @@
+
+
 vernon-oss
 ===============
 
@@ -25,7 +27,7 @@ gradle官方使用说明，非常详细<br/>
 ### 2.项目导入IDEA
         本地local环境
         $ gradle idea -Denv=local, 默认是 local,可以指定是 alpha, product
-        在 document 里面导入 sql, 创建好数据库
+        在 document 里面导入 oss.sql, 创建好数据库
 
 
 ### 3.打jar包
@@ -43,4 +45,3 @@ gradle官方使用说明，非常详细<br/>
 > 联系方式 <br>
 > QQ: 1147901965 <br>
 > Email: chengcheng222e@sina.com   <br>
-
